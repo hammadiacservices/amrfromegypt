@@ -297,7 +297,7 @@
 
   /* ── SECTION COMMONS ── */
   section {
-    padding: 7rem 5%;
+    padding: 5rem 5%;
     max-width: 1200px;
     margin: 0 auto;
   }
@@ -2030,8 +2030,13 @@
         observer.unobserve(entry.target);
       }
     });
-  }, { threshold: 0.1 });
+  }, { threshold: 0.05, rootMargin: '0px 0px -50px 0px' });
   reveals.forEach(el => observer.observe(el));
+
+  // Fallback: make everything visible after 1 second regardless
+  setTimeout(() => {
+    reveals.forEach(el => el.classList.add('visible'));
+  }, 1000);
 
   // Form submit
   function handleSubmit() {
