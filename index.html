@@ -1,0 +1,2040 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amr From Egypt – Egyptian Exporters to the World</title>
+<meta name="description" content="Amr From Egypt is a premier Egyptian export partner supplying fruits, vegetables, spices, foodstuffs, textiles, plastics, and electrical parts to international wholesale buyers globally.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0B1D35;
+    --navy-deep: #071526;
+    --navy-mid: #142847;
+    --navy-light: #1E3A5F;
+    --gold: #C49A3C;
+    --gold-light: #DDB96A;
+    --gold-pale: #F5E9CC;
+    --white: #FFFFFF;
+    --off-white: #F7F4EF;
+    --muted: #8FA3BF;
+    --border: rgba(196,154,60,0.2);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Jost', sans-serif;
+    background: var(--navy-deep);
+    color: var(--white);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Cormorant Garamond', serif;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 1000;
+    background: rgba(7,21,38,0.92);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border);
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 72px;
+    transition: background 0.3s;
+  }
+
+  .nav-logo {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+  }
+  .nav-logo span:first-child {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--white);
+    letter-spacing: 0.02em;
+  }
+  .nav-logo span:last-child {
+    font-size: 0.62rem;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+  }
+  .nav-links a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 0.82rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--gold); }
+
+  .nav-cta {
+    background: var(--gold);
+    color: var(--navy-deep) !important;
+    padding: 0.5rem 1.2rem;
+    border-radius: 2px;
+    font-weight: 600 !important;
+    color: var(--navy-deep) !important;
+    transition: background 0.2s !important;
+  }
+  .nav-cta:hover { background: var(--gold-light) !important; color: var(--navy-deep) !important; }
+
+  .hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 4px;
+  }
+  .hamburger span {
+    display: block;
+    width: 24px; height: 2px;
+    background: var(--white);
+    transition: 0.3s;
+  }
+
+  /* ── HERO ── */
+  #home {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: var(--navy-deep);
+  }
+
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(to right, rgba(7,21,38,0.92) 0%, rgba(7,21,38,0.65) 50%, rgba(7,21,38,0.4) 100%),
+      url('https://images.pexels.com/photos/2226458/pexels-photo-2226458.jpeg?auto=compress&cs=tinysrgb&w=1600') center/cover no-repeat;
+  }
+
+  .hero-grid-overlay {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(196,154,60,0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(196,154,60,0.04) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 1;
+    padding: 0 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+    padding-top: 72px;
+  }
+
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.5rem;
+  }
+  .hero-eyebrow::before {
+    content: '';
+    display: block;
+    width: 32px; height: 1px;
+    background: var(--gold);
+  }
+
+  .hero-title {
+    font-size: clamp(3rem, 7vw, 5.5rem);
+    font-weight: 600;
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+    color: var(--white);
+    margin-bottom: 1.5rem;
+    max-width: 700px;
+  }
+
+  .hero-title em {
+    font-style: italic;
+    color: var(--gold);
+  }
+
+  .hero-sub {
+    font-size: 1.05rem;
+    font-weight: 300;
+    line-height: 1.7;
+    color: var(--muted);
+    max-width: 520px;
+    margin-bottom: 2.5rem;
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 4rem;
+  }
+
+  .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: var(--gold);
+    color: var(--navy-deep);
+    padding: 0.9rem 2rem;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 2px;
+    transition: background 0.2s, transform 0.2s;
+    cursor: pointer;
+    border: none;
+  }
+  .btn-primary:hover { background: var(--gold-light); transform: translateY(-1px); }
+
+  .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: transparent;
+    color: var(--white);
+    padding: 0.9rem 2rem;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border-radius: 2px;
+    border: 1px solid rgba(255,255,255,0.2);
+    transition: border-color 0.2s, color 0.2s;
+  }
+  .btn-secondary:hover { border-color: var(--gold); color: var(--gold); }
+
+  .hero-stats {
+    display: flex;
+    gap: 3rem;
+    padding-top: 2.5rem;
+    border-top: 1px solid var(--border);
+    flex-wrap: wrap;
+  }
+
+  .hero-stat {}
+  .hero-stat .num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.2rem;
+    font-weight: 600;
+    color: var(--gold);
+    line-height: 1;
+    display: block;
+  }
+  .hero-stat .label {
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: block;
+    margin-top: 0.25rem;
+  }
+
+  /* ── TRUST BAR ── */
+  .trust-bar {
+    background: var(--navy-mid);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    padding: 1.4rem 5%;
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+  }
+  .trust-item {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  .trust-icon {
+    width: 18px; height: 18px;
+    color: var(--gold);
+    flex-shrink: 0;
+  }
+
+  /* ── SECTION COMMONS ── */
+  section {
+    padding: 7rem 5%;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  section.full-bleed {
+    max-width: 100%;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .section-header {
+    margin-bottom: 4rem;
+  }
+
+  .section-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1rem;
+  }
+  .section-eyebrow::before {
+    content: '';
+    display: block;
+    width: 24px; height: 1px;
+    background: var(--gold);
+  }
+
+  .section-title {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 600;
+    line-height: 1.15;
+    color: var(--white);
+    max-width: 540px;
+  }
+
+  .section-title em {
+    font-style: italic;
+    color: var(--gold);
+  }
+
+  .section-desc {
+    margin-top: 1rem;
+    font-size: 1rem;
+    font-weight: 300;
+    line-height: 1.75;
+    color: var(--muted);
+    max-width: 560px;
+  }
+
+  /* ── ABOUT ── */
+  #about { padding-top: 0; }
+  .about-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+    align-items: center;
+  }
+
+  .about-visual {
+    position: relative;
+  }
+  .about-img-main {
+    width: 100%;
+    aspect-ratio: 4/5;
+    object-fit: cover;
+    border-radius: 4px;
+    display: block;
+    background: var(--navy-light);
+  }
+
+  .about-img-placeholder {
+    width: 100%;
+    aspect-ratio: 4/5;
+    border-radius: 4px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .about-accent-card {
+    position: absolute;
+    bottom: -1.5rem;
+    right: -1.5rem;
+    background: var(--gold);
+    color: var(--navy-deep);
+    padding: 1.5rem 2rem;
+    border-radius: 2px;
+    min-width: 200px;
+  }
+  .about-accent-card .big {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 1;
+    display: block;
+  }
+  .about-accent-card .small {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-top: 0.25rem;
+    display: block;
+  }
+
+  .about-text .pillars {
+    margin-top: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  .pillar {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+  .pillar-icon {
+    width: 40px; height: 40px;
+    background: rgba(196,154,60,0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: var(--gold);
+  }
+  .pillar-icon svg { width: 18px; height: 18px; }
+  .pillar-text h4 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--white);
+    margin-bottom: 0.25rem;
+    font-family: 'Jost', sans-serif;
+  }
+  .pillar-text p {
+    font-size: 0.88rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+
+  /* ── PRODUCTS ── */
+  #products {
+    background: var(--navy-mid);
+    max-width: 100%;
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+  #products .inner {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .category-tabs {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 3rem;
+  }
+  .tab-btn {
+    padding: 0.5rem 1.1rem;
+    background: transparent;
+    border: 1px solid rgba(255,255,255,0.1);
+    color: var(--muted);
+    font-family: 'Jost', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .tab-btn:hover, .tab-btn.active {
+    background: var(--gold);
+    border-color: var(--gold);
+    color: var(--navy-deep);
+  }
+
+  .category-panel {
+    display: none;
+  }
+  .category-panel.active {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    gap: 4rem;
+    align-items: start;
+    animation: fadeIn 0.3s ease;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .cat-content h3 {
+    font-size: 2.2rem;
+    font-weight: 600;
+    color: var(--white);
+    margin-bottom: 1rem;
+  }
+  .cat-content .cat-desc {
+    font-size: 0.95rem;
+    color: var(--muted);
+    line-height: 1.75;
+    margin-bottom: 2rem;
+  }
+
+  .cat-badges {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+  }
+  .badge {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 0.35rem 0.85rem;
+    border-radius: 2px;
+    border: 1px solid var(--border);
+    color: var(--gold);
+  }
+
+  .sellers-title {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .sellers-title::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  .sellers-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem 1rem;
+  }
+  .seller-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.85rem;
+    color: var(--off-white);
+    line-height: 1.4;
+  }
+  .seller-item::before {
+    content: '';
+    width: 4px; height: 4px;
+    background: var(--gold);
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .cat-image-block {
+    position: sticky;
+    top: 100px;
+  }
+  .cat-img-frame {
+    width: 100%;
+    aspect-ratio: 3/4;
+    border-radius: 4px;
+    position: relative;
+    overflow: hidden;
+  }
+  /* ── SERVICES ── */
+  #services {}
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2px;
+    margin-top: 4rem;
+  }
+  .service-card {
+    background: var(--navy-mid);
+    padding: 3rem;
+    position: relative;
+    overflow: hidden;
+    transition: background 0.2s;
+  }
+  .service-card:hover { background: var(--navy-light); }
+  .service-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 3px; height: 0;
+    background: var(--gold);
+    transition: height 0.3s;
+  }
+  .service-card:hover::before { height: 100%; }
+
+  .service-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3.5rem;
+    font-weight: 700;
+    color: rgba(196,154,60,0.12);
+    line-height: 1;
+    margin-bottom: 1.5rem;
+  }
+  .service-icon-row {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+  }
+  .service-icon-wrap {
+    width: 44px; height: 44px;
+    background: rgba(196,154,60,0.1);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    color: var(--gold);
+  }
+  .service-icon-wrap svg { width: 20px; height: 20px; }
+  .service-card h3 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: var(--white);
+    font-family: 'Cormorant Garamond', serif;
+  }
+  .service-card p {
+    font-size: 0.9rem;
+    color: var(--muted);
+    line-height: 1.75;
+    margin-top: 0.75rem;
+    margin-bottom: 1.5rem;
+  }
+  .service-points {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  .service-points li {
+    font-size: 0.82rem;
+    color: var(--off-white);
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    line-height: 1.5;
+  }
+  .service-points li::before {
+    content: '→';
+    color: var(--gold);
+    flex-shrink: 0;
+    font-size: 0.8rem;
+    margin-top: 0.05rem;
+  }
+
+  /* ── WHY US ── */
+  #why {
+    background: var(--navy-deep);
+  }
+  .why-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+    align-items: center;
+  }
+  .why-right {}
+  .why-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5px;
+  }
+  .why-card {
+    background: var(--navy-mid);
+    padding: 1.75rem 2rem;
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    gap: 1.25rem;
+    align-items: start;
+    transition: background 0.2s;
+  }
+  .why-card:hover { background: var(--navy-light); }
+  .why-card-icon {
+    width: 44px; height: 44px;
+    background: rgba(196,154,60,0.1);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    color: var(--gold);
+    flex-shrink: 0;
+  }
+  .why-card-icon svg { width: 20px; height: 20px; }
+  .why-card h4 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--white);
+    font-family: 'Jost', sans-serif;
+    margin-bottom: 0.35rem;
+  }
+  .why-card p {
+    font-size: 0.85rem;
+    color: var(--muted);
+    line-height: 1.65;
+  }
+
+  .why-left .big-quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    font-weight: 500;
+    font-style: italic;
+    color: var(--white);
+    line-height: 1.4;
+    margin-bottom: 2rem;
+  }
+  .why-left .big-quote em {
+    color: var(--gold);
+    font-style: italic;
+  }
+
+  .process-steps {
+    margin-top: 3rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+  .process-step {
+    display: flex;
+    gap: 1.5rem;
+    position: relative;
+    padding-bottom: 2rem;
+  }
+  .process-step:last-child { padding-bottom: 0; }
+  .step-line-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .step-dot {
+    width: 36px; height: 36px;
+    background: rgba(196,154,60,0.1);
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--gold);
+  }
+  .step-connector {
+    flex: 1;
+    width: 1px;
+    background: var(--border);
+    margin-top: 6px;
+  }
+  .process-step:last-child .step-connector { display: none; }
+  .step-body h5 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--white);
+    margin-bottom: 0.25rem;
+    font-family: 'Jost', sans-serif;
+  }
+  .step-body p {
+    font-size: 0.82rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+
+  /* ── CERTIFICATIONS ── */
+  #certifications {
+    background: var(--navy-mid);
+    max-width: 100%;
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+  #certifications .inner {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .cert-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5px;
+  }
+  .cert-card {
+    background: var(--navy-deep);
+    padding: 2.5rem;
+    border-bottom: 2px solid transparent;
+    transition: border-color 0.2s;
+  }
+  .cert-card:hover { border-color: var(--gold); }
+  .cert-card h4 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--white);
+    margin-bottom: 0.5rem;
+    font-family: 'Jost', sans-serif;
+  }
+  .cert-card p {
+    font-size: 0.85rem;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+  .cert-placeholder {
+    display: inline-block;
+    background: rgba(196,154,60,0.1);
+    border: 1px dashed rgba(196,154,60,0.4);
+    color: var(--gold);
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 0.2rem 0.6rem;
+    border-radius: 2px;
+    margin-top: 0.75rem;
+  }
+  .cert-icon-wrap {
+    width: 48px; height: 48px;
+    background: rgba(196,154,60,0.08);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    color: var(--gold);
+    margin-bottom: 1.25rem;
+  }
+  .cert-icon-wrap svg { width: 22px; height: 22px; }
+
+  /* ── QA PROCESS ── */
+  #qa-process {}
+  .qa-timeline {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0;
+    margin-top: 4rem;
+    position: relative;
+  }
+  .qa-timeline::before {
+    content: '';
+    position: absolute;
+    top: 28px;
+    left: 10%;
+    right: 10%;
+    height: 1px;
+    background: var(--border);
+  }
+  .qa-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0 1rem;
+    position: relative;
+  }
+  .qa-num {
+    width: 56px; height: 56px;
+    background: var(--navy-mid);
+    border: 1px solid var(--gold);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--gold);
+    margin-bottom: 1.25rem;
+    position: relative;
+    z-index: 1;
+    background: var(--navy-deep);
+  }
+  .qa-step h5 {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--white);
+    margin-bottom: 0.4rem;
+    font-family: 'Jost', sans-serif;
+  }
+  .qa-step p {
+    font-size: 0.75rem;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+
+  /* ── CONTACT / RFQ ── */
+  #contact {
+    background: var(--navy-deep);
+    max-width: 100%;
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+  #contact .inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 6rem;
+    align-items: start;
+  }
+
+  .contact-info {}
+  .contact-detail {
+    margin-top: 2.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  .c-row {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-start;
+  }
+  .c-icon {
+    width: 40px; height: 40px;
+    background: rgba(196,154,60,0.1);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    color: var(--gold);
+    flex-shrink: 0;
+  }
+  .c-icon svg { width: 18px; height: 18px; }
+  .c-text small {
+    display: block;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.2rem;
+  }
+  .c-text span {
+    font-size: 0.95rem;
+    color: var(--white);
+  }
+
+  .whatsapp-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    background: #25D366;
+    color: white;
+    padding: 0.85rem 1.75rem;
+    border-radius: 2px;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-top: 2.5rem;
+    transition: background 0.2s;
+  }
+  .whatsapp-btn:hover { background: #1ebe59; }
+  .whatsapp-btn svg { width: 20px; height: 20px; }
+
+  /* RFQ Form */
+  .rfq-form {
+    background: var(--navy-mid);
+    padding: 3rem;
+    border-radius: 2px;
+    border: 1px solid var(--border);
+  }
+  .rfq-form h3 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: var(--white);
+    margin-bottom: 0.5rem;
+  }
+  .rfq-form .form-sub {
+    font-size: 0.88rem;
+    color: var(--muted);
+    margin-bottom: 2rem;
+  }
+
+  .form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+  .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+  .form-group.full { grid-column: 1 / -1; }
+  .form-group label {
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 2px;
+    padding: 0.75rem 1rem;
+    color: var(--white);
+    font-family: 'Jost', sans-serif;
+    font-size: 0.9rem;
+    outline: none;
+    transition: border-color 0.2s;
+    width: 100%;
+  }
+  .form-group input:focus,
+  .form-group select:focus,
+  .form-group textarea:focus {
+    border-color: var(--gold);
+  }
+  .form-group select option { background: var(--navy-deep); }
+  .form-group textarea { resize: vertical; min-height: 100px; }
+
+  .form-submit {
+    margin-top: 1.5rem;
+    width: 100%;
+    padding: 1rem;
+    background: var(--gold);
+    color: var(--navy-deep);
+    border: none;
+    border-radius: 2px;
+    font-family: 'Jost', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  .form-submit:hover { background: var(--gold-light); }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--navy-deep);
+    border-top: 1px solid var(--border);
+    padding: 4rem 5% 2rem;
+  }
+  .footer-top {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 4rem;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid var(--border);
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .footer-brand p {
+    font-size: 0.88rem;
+    color: var(--muted);
+    line-height: 1.7;
+    margin-top: 1rem;
+    max-width: 300px;
+  }
+  .footer-col h5 {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.25rem;
+  }
+  .footer-col ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+  .footer-col ul a {
+    font-size: 0.85rem;
+    color: var(--muted);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .footer-col ul a:hover { color: var(--gold); }
+  .footer-bottom {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-top: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  .footer-bottom p {
+    font-size: 0.78rem;
+    color: var(--muted);
+  }
+
+  /* ── MOBILE NAV ── */
+  .mobile-menu {
+    display: none;
+    position: fixed;
+    top: 72px; left: 0; right: 0;
+    background: var(--navy-deep);
+    border-bottom: 1px solid var(--border);
+    padding: 2rem 5%;
+    flex-direction: column;
+    gap: 1.5rem;
+    z-index: 999;
+  }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+    .about-wrapper { grid-template-columns: 1fr; gap: 3rem; }
+    .about-accent-card { position: static; margin-top: 1rem; display: inline-block; }
+    .category-panel.active { grid-template-columns: 1fr; }
+    .cat-image-block { position: static; }
+    .services-grid { grid-template-columns: 1fr; }
+    .why-layout { grid-template-columns: 1fr; gap: 3rem; }
+    .cert-grid { grid-template-columns: 1fr 1fr; }
+    .qa-timeline { grid-template-columns: 1fr; }
+    .qa-timeline::before { display: none; }
+    .qa-step { flex-direction: row; text-align: left; gap: 1rem; align-items: flex-start; }
+    #contact .inner { grid-template-columns: 1fr; gap: 3rem; }
+    .footer-top { grid-template-columns: 1fr; gap: 2.5rem; }
+    .form-grid { grid-template-columns: 1fr; }
+    nav { height: 60px; }
+    .mobile-menu { top: 60px; }
+  }
+  @media (max-width: 600px) {
+    section { padding: 4rem 4%; }
+    #products { padding: 4rem 4%; }
+    #certifications { padding: 4rem 4%; }
+    #contact { padding: 4rem 4%; }
+    .cert-grid { grid-template-columns: 1fr; }
+    .hero-stats { gap: 1.5rem; }
+    .rfq-form { padding: 1.5rem; }
+  }
+
+  /* ── SCROLL ANIMATION ── */
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-logo">
+    <span>Amr From Egypt</span>
+    <span>Egyptian Exporters · Est. Cairo</span>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#products">Products</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#why">Why Us</a></li>
+    <li><a href="#contact" class="nav-cta">Request a Quote</a></li>
+  </ul>
+  <button class="hamburger" id="hamBtn" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home" onclick="closeMenu()">Home</a>
+  <a href="#about" onclick="closeMenu()">About</a>
+  <a href="#products" onclick="closeMenu()">Products</a>
+  <a href="#services" onclick="closeMenu()">Services</a>
+  <a href="#why" onclick="closeMenu()">Why Us</a>
+  <a href="#certifications" onclick="closeMenu()">Certifications</a>
+  <a href="#contact" onclick="closeMenu()">Request a Quote</a>
+</div>
+
+<!-- HERO -->
+<section id="home" style="padding-top:0; max-width:100%;">
+  <div class="hero-bg"></div>
+  <div class="hero-grid-overlay"></div>
+  <div class="hero-content">
+    <p class="hero-eyebrow">Cairo, Egypt · Global Export Partner</p>
+    <h1 class="hero-title">Egypt's Finest,<br><em>Delivered</em><br>to Your Market.</h1>
+    <p class="hero-sub">We supply international importers, distributors, and private-label buyers with premium Egyptian products — backed by reliable logistics, full export documentation, and scalable volumes.</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        Request a Quotation
+      </a>
+      <a href="#products" class="btn-secondary">Browse Products</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat">
+        <span class="num">8+</span>
+        <span class="label">Product Categories</span>
+      </div>
+      <div class="hero-stat">
+        <span class="num">50+</span>
+        <span class="label">Export Lines</span>
+      </div>
+      <div class="hero-stat">
+        <span class="num">5</span>
+        <span class="label">Continents Served</span>
+      </div>
+      <div class="hero-stat">
+        <span class="num">100%</span>
+        <span class="label">Documentation Ready</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-item">
+    <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+    Export-Ready Operations
+  </div>
+  <div class="trust-item">
+    <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+    Logistics Coordination
+  </div>
+  <div class="trust-item">
+    <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+    International Compliance
+  </div>
+  <div class="trust-item">
+    <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+    Private Label Available
+  </div>
+  <div class="trust-item">
+    <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+    Scalable Wholesale Volumes
+  </div>
+  <div class="trust-item">
+    <svg class="trust-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+    Fast Response Times
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-wrapper">
+    <div class="about-visual reveal">
+      <div class="about-img-placeholder" style="background:none; border:none;">
+        <img src="https://images.pexels.com/photos/4487361/pexels-photo-4487361.jpeg?auto=compress&cs=tinysrgb&w=800&h=1000&fit=crop" alt="Export warehouse operations" style="width:100%; height:100%; object-fit:cover; border-radius:4px; position:absolute; inset:0;">
+      </div>
+      <div class="about-accent-card">
+        <span class="big">20+</span>
+        <span class="small">Years of Egyptian Trade Heritage</span>
+      </div>
+    </div>
+    <div class="about-text reveal">
+      <p class="section-eyebrow">Who We Are</p>
+      <h2 class="section-title">A Trusted Bridge Between <em>Egypt</em> and the World</h2>
+      <p class="section-desc">Amr From Egypt is Cairo-based multi-category export partner connecting international buyers with premium Egyptian-origin products. We operate an audited supplier network across agriculture, food processing, textiles, and industrial goods — providing end-to-end export services from sourcing through documentation and delivery.</p>
+      <p class="section-desc" style="margin-top:1rem;">Our mission is straightforward: make Egyptian-origin sourcing reliable, transparent, and scalable for global buyers who cannot afford supply chain uncertainty.</p>
+      <div class="pillars">
+        <div class="pillar">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div class="pillar-text">
+            <h4>Audited Supplier Network</h4>
+            <p>We work with vetted growers, processors, and manufacturers across Egypt — enabling consistent quality and scalable output for large-volume orders.</p>
+          </div>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div class="pillar-text">
+            <h4>Quality Control at Every Stage</h4>
+            <p>From farm gate to shipping container, our QC processes include visual grading, lab testing, moisture control, and pre-shipment inspection protocols.</p>
+          </div>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <div class="pillar-text">
+            <h4>Export Experience Across Continents</h4>
+            <p>We understand the documentation, customs, and logistical requirements of importing into Europe, the Gulf, Asia, and beyond — reducing clearance friction for buyers.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" style="padding-top:6rem; padding-bottom:6rem;">
+  <div class="inner">
+    <div class="section-header reveal">
+      <p class="section-eyebrow">Our Portfolio</p>
+      <h2 class="section-title">Eight Categories.<br><em>One</em> Reliable Source.</h2>
+      <p class="section-desc">From fresh produce to industrial components, our product range enables consolidated Egyptian sourcing under a single trusted export partner.</p>
+    </div>
+
+    <div class="category-tabs">
+      <button class="tab-btn active" onclick="showCat('fruits')">Fruits</button>
+      <button class="tab-btn" onclick="showCat('vegetables')">Vegetables</button>
+      <button class="tab-btn" onclick="showCat('spices')">Spices</button>
+      <button class="tab-btn" onclick="showCat('foodstuffs')">Foodstuffs</button>
+      <button class="tab-btn" onclick="showCat('textiles')">Textiles</button>
+      <button class="tab-btn" onclick="showCat('plastics')">Plastics</button>
+      <button class="tab-btn" onclick="showCat('electrical')">Electrical</button>
+      <button class="tab-btn" onclick="showCat('misc')">Miscellaneous</button>
+    </div>
+
+    <!-- FRUITS -->
+    <div class="category-panel active" id="cat-fruits">
+      <div class="cat-content">
+        <h3>Fresh &amp; Processed Fruits</h3>
+        <p class="cat-desc">We supply premium seasonal and year-round fruits in both fresh and value-added processed forms. Our network of audited growers and processing facilities enables reliable volumes, uniform grading, and traceable sourcing from Egypt's most productive growing regions.</p>
+        <div class="cat-badges">
+          <span class="badge">Fresh</span>
+          <span class="badge">Frozen</span>
+          <span class="badge">Dried</span>
+          <span class="badge">Private Label</span>
+          <span class="badge">Custom Packaging</span>
+        </div>
+        <p class="sellers-title">Top Export Lines</p>
+        <div class="sellers-grid">
+          <span class="seller-item">Oranges (fresh or dried)</span>
+          <span class="seller-item">Strawberries (fresh or frozen)</span>
+          <span class="seller-item">Grapes &amp; Raisins</span>
+          <span class="seller-item">Mandarins &amp; Tangerines</span>
+          <span class="seller-item">Guavas (fresh or dried)</span>
+          <span class="seller-item">Mangoes (fresh or dried)</span>
+          <span class="seller-item">Dates (fresh or dried)</span>
+          <span class="seller-item">Lemons &amp; Limes</span>
+          <span class="seller-item">Bananas (fresh or dried)</span>
+          <span class="seller-item">Peaches &amp; Nectarines</span>
+          <span class="seller-item">Seasonal varieties</span>
+        </div>
+      </div>
+      <div class="cat-image-block">
+        <div class="cat-img-frame" style="background:none; border:none; overflow:hidden;">
+          <img src="https://images.pexels.com/photos/2171374/pexels-photo-2171374.jpeg?auto=compress&cs=tinysrgb&w=800&h=1050&fit=crop" alt="Fresh Egyptian oranges on tree" style="width:100%; height:100%; object-fit:cover; border-radius:4px; position:absolute; inset:0;">
+        </div>
+      </div>
+    </div>
+
+    <!-- VEGETABLES -->
+    <div class="category-panel" id="cat-vegetables">
+      <div class="cat-content">
+        <h3>Fresh &amp; Processed Vegetables</h3>
+        <p class="cat-desc">Our vegetable range covers fresh produce as well as processed alternatives including frozen, dehydrated, and pickled lines. Standardized sorting, grading, and pre-cooling procedures preserve freshness for industrial, retail, and foodservice buyers across global markets.</p>
+        <div class="cat-badges">
+          <span class="badge">Fresh</span>
+          <span class="badge">Chilled</span>
+          <span class="badge">Frozen</span>
+          <span class="badge">Dried</span>
+          <span class="badge">Pickled</span>
+        </div>
+        <p class="sellers-title">Top Export Lines</p>
+        <div class="sellers-grid">
+          <span class="seller-item">Potatoes (fresh or chilled)</span>
+          <span class="seller-item">Lentils, Chickpeas &amp; Beans</span>
+          <span class="seller-item">Frozen vegetable mixes</span>
+          <span class="seller-item">Onions &amp; Shallots</span>
+          <span class="seller-item">Sweet Potatoes</span>
+          <span class="seller-item">Dried Onion (whole/powder)</span>
+          <span class="seller-item">Olives &amp; Pickled Vegetables</span>
+          <span class="seller-item">Tomatoes (fresh or chilled)</span>
+          <span class="seller-item">Garlic (fresh or chilled)</span>
+          <span class="seller-item">Carrots &amp; Turnips</span>
+          <span class="seller-item">Leafy Greens</span>
+        </div>
+      </div>
+      <div class="cat-image-block">
+        <div class="cat-img-frame" style="background:none; border:none; overflow:hidden;">
+          <img src="https://images.pexels.com/photos/3297455/pexels-photo-3297455.jpeg?auto=compress&cs=tinysrgb&w=800&h=1050&fit=crop" alt="Fresh vegetables at market" style="width:100%; height:100%; object-fit:cover; border-radius:4px; position:absolute; inset:0;">
+        </div>
+      </div>
+    </div>
+
+    <!-- SPICES -->
+    <div class="category-panel" id="cat-spices">
+      <div class="cat-content">
+        <h3>Fresh &amp; Processed Spices</h3>
+        <p class="cat-desc">We offer whole, ground, and blended spices sourced from reputable Egyptian farms and packed in controlled environments. Moisture control, purity checks, and contamination prevention ensure aromatic integrity and full compliance with international food safety standards for every consignment.</p>
+        <div class="cat-badges">
+          <span class="badge">Whole</span>
+          <span class="badge">Ground</span>
+          <span class="badge">Blended</span>
+          <span class="badge">Bulk</span>
+          <span class="badge">Retail Ready</span>
+        </div>
+        <p class="sellers-title">Top Export Lines</p>
+        <div class="sellers-grid">
+          <span class="seller-item">Hibiscus (whole or ground)</span>
+          <span class="seller-item">Parsley &amp; Basil</span>
+          <span class="seller-item">Oregano &amp; Thyme</span>
+          <span class="seller-item">Bay Leaf &amp; Dill</span>
+          <span class="seller-item">Spearmint &amp; Peppermint</span>
+          <span class="seller-item">Chili (whole or powdered)</span>
+          <span class="seller-item">Black Pepper</span>
+          <span class="seller-item">Paprika</span>
+          <span class="seller-item">Ginger &amp; Cinnamon</span>
+          <span class="seller-item">Gum (Olibanum, Arabic)</span>
+          <span class="seller-item">Cumin &amp; Coriander</span>
+          <span class="seller-item">Sage</span>
+        </div>
+      </div>
+      <div class="cat-image-block">
+        <div class="cat-img-frame" style="background:none; border:none; overflow:hidden;">
+          <img src="https://images.pexels.com/photos/2260825/pexels-photo-2260825.jpeg?auto=compress&cs=tinysrgb&w=800&h=1050&fit=crop" alt="Variety of spices for sale" style="width:100%; height:100%; object-fit:cover; border-radius:4px; position:absolute; inset:0;">
+        </div>
+      </div>
+    </div>
+
+    <!-- FOODSTUFFS -->
+    <div class="category-panel" id="cat-foodstuffs">
+      <div class="cat-content">
+        <h3>Other Foodstuffs</h3>
+        <p class="cat-desc">Complementary food products tailored to wholesale, foodservice, and private-label programs. Items are selected based on shelf stability, consistent specifications, and suitability for international export packaging — enabling buyers to consolidate sourcing with a single reliable Egyptian partner.</p>
+        <div class="cat-badges">
+          <span class="badge">Wholesale</span>
+          <span class="badge">Private Label</span>
+          <span class="badge">Foodservice</span>
+          <span class="badge">Retail-Ready</span>
+        </div>
+        <p class="sellers-title">Top Export Lines</p>
+        <div class="sellers-grid">
+          <span class="seller-item">Extra Virgin Olive Oil</span>
+          <span class="seller-item">Tomato Pastes &amp; Sauces</span>
+          <span class="seller-item">Chili Pastes &amp; Sauces</span>
+          <span class="seller-item">Condiment Pastes</span>
+          <span class="seller-item">Jams &amp; Jellies</span>
+          <span class="seller-item">Pickled Items</span>
+          <span class="seller-item">Vinegars</span>
+          <span class="seller-item">Molasses &amp; Date Syrup</span>
+          <span class="seller-item">Seeds &amp; Grains</span>
+        </div>
+      </div>
+      <div class="cat-image-block">
+        <div class="cat-img-frame" style="background:none; border:none; overflow:hidden;">
+          <img src="https://images.pexels.com/photos/3737651/pexels-photo-3737651.jpeg?auto=compress&cs=tinysrgb&w=800&h=1050&fit=crop" alt="Olive oil and food products" style="width:100%; height:100%; object-fit:cover; border-radius:4px; position:absolute; inset:0;">
+        </div>
+      </div>
+    </div>
+
+    <!-- TEXTILES -->
+    <div class="category-panel" id="cat-textiles">
+      <div class="cat-content">
+        <h3>Textiles &amp; Clothing</h3>
+        <p class="cat-desc">Our textile and garment offerings combine quality Egyptian cotton materials, precise workmanship, and customizable production runs. We support private labeling, size assortments, and packaging configurations aligned with retailer and distributor specifications for both fast-fashion and classic buyers.</p>
+        <div class="cat-badges">
+          <span class="badge">Egyptian Cotton</span>
+          <span class="badge">Private Label</span>
+          <span class="badge">Custom Runs</span>
+          <span class="badge">OEM</span>
+        </div>
+        <p class="sellers-title">Top Export Lines</p>
+        <div class="sellers-grid">
+          <span class="seller-item">Fabrics &amp; Fibers</span>
+          <span class="seller-item">Men's Clothing</span>
+          <span class="seller-item">Women's Clothing</span>
+          <span class="seller-item">Shoes &amp; Footwear</span>
+          <span class="seller-item">Towels</span>
+          <span class="seller-item">Bed Sheets &amp; Covers</span>
+        </div>
+      </div>
+      <div class="cat-image-block">
+        <div class="cat-img-frame" style="background:none; border:none; overflow:hidden;">
+          <img src="https://images.pexels.com/photos/236748/pexels-photo-236748.jpeg?auto=compress&cs=tinysrgb&w=800&h=1050&fit=crop" alt="Colorful textile fabric rolls" style="width:100%; height:100%; object-fit:cover; border-radius:4px; position:absolute; inset:0;">
+        </div>
+      </div>
+    </div>
+
+    <!-- PLASTICS -->
+    <div class="category-panel" id="cat-plastics">
+      <div class="cat-content">
+        <h3>Plastics</h3>
+        <p class="cat-desc">We source and export plastic products manufactured to defined technical specifications for industrial and commercial use. Emphasis is placed on material consistency, dimensional accuracy, and packaging that prevents deformation or damage during long-haul international shipping.</p>
+        <div class="cat-badges">
+          <span class="badge">Industrial Grade</span>
+          <span class="badge">Primary Forms</span>
+          <span class="badge">Technical Spec</span>
+          <span class="badge">Large Volume</span>
+        </div>
+        <p class="sellers-title">Top Export Lines</p>
+        <div class="sellers-grid">
+          <span class="seller-item">PE plates, sheets &amp; film</span>
+          <span class="seller-item">PET resin (viscosity ≥78 ml/g)</span>
+          <span class="seller-item">PVC (primary, unmixed)</span>
+          <span class="seller-item">Plastic-based products</span>
+        </div>
+      </div>
+      <div class="cat-image-block">
+        <div class="cat-img-frame" style="background:none; border:none; overflow:hidden;">
+          <img src="https://images.pexels.com/photos/1108101/pexels-photo-1108101.jpeg?auto=compress&cs=tinysrgb&w=800&h=1050&fit=crop" alt="Industrial plastics manufacturing" style="width:100%; height:100%; object-fit:cover; border-radius:4px; position:absolute; inset:0;">
+        </div>
+      </div>
+    </div>
+
+    <!-- ELECTRICAL -->
+    <div class="category-panel" id="cat-electrical">
+      <div class="cat-content">
+        <h3>Electrical Parts</h3>
+        <p class="cat-desc">We provide a range of electrical components produced according to recognized technical standards. Each shipment is prepared with protective packaging, clear labeling, and full documentation to facilitate smooth customs clearance and safe handling upon arrival at the buyer's facility.</p>
+        <div class="cat-badges">
+          <span class="badge">CE Compliant</span>
+          <span class="badge">Technical Docs</span>
+          <span class="badge">Protected Packaging</span>
+        </div>
+        <p class="sellers-title">Top Export Lines</p>
+        <div class="sellers-grid">
+          <span class="seller-item">Control &amp; Distribution Boards</span>
+          <span class="seller-item">Ignition Sets &amp; Wiring Harnesses</span>
+          <span class="seller-item">Transformers</span>
+          <span class="seller-item">Cables</span>
+          <span class="seller-item">Lights &amp; Lighting Components</span>
+          <span class="seller-item">Wires</span>
+        </div>
+      </div>
+      <div class="cat-image-block">
+        <div class="cat-img-frame" style="background:none; border:none; overflow:hidden;">
+          <img src="https://images.pexels.com/photos/257736/pexels-photo-257736.jpeg?auto=compress&cs=tinysrgb&w=800&h=1050&fit=crop" alt="Electrical cables and components" style="width:100%; height:100%; object-fit:cover; border-radius:4px; position:absolute; inset:0;">
+        </div>
+      </div>
+    </div>
+
+    <!-- MISC -->
+    <div class="category-panel" id="cat-misc">
+      <div class="cat-content">
+        <h3>Miscellaneous Products</h3>
+        <p class="cat-desc">A range of niche and complementary products spanning multiple sectors. Produced according to recognized technical standards, each shipment is prepared with protective packaging, clear labeling, and full documentation for smooth international customs clearance and buyer satisfaction.</p>
+        <div class="cat-badges">
+          <span class="badge">Multi-Sector</span>
+          <span class="badge">Full Docs</span>
+          <span class="badge">On Request</span>
+        </div>
+        <p class="sellers-title">Top Export Lines</p>
+        <div class="sellers-grid">
+          <span class="seller-item">Vehicle Parts &amp; Accessories</span>
+          <span class="seller-item">Pharmaceutical Products</span>
+          <span class="seller-item">Chemical Products</span>
+          <span class="seller-item">Salts</span>
+          <span class="seller-item">Cement</span>
+          <span class="seller-item">Fertilizers</span>
+          <span class="seller-item">Marble</span>
+          <span class="seller-item">Furniture</span>
+        </div>
+      </div>
+      <div class="cat-image-block">
+        <div class="cat-img-frame" style="background:none; border:none; overflow:hidden;">
+          <img src="https://images.pexels.com/photos/906494/pexels-photo-906494.jpeg?auto=compress&cs=tinysrgb&w=800&h=1050&fit=crop" alt="Industrial cargo and miscellaneous exports" style="width:100%; height:100%; object-fit:cover; border-radius:4px; position:absolute; inset:0;">
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-header reveal">
+    <p class="section-eyebrow">Export Capabilities</p>
+    <h2 class="section-title">How We Reduce Your <em>Sourcing Risk</em></h2>
+    <p class="section-desc">Every service we offer is designed to eliminate the friction that makes international sourcing difficult — from packaging decisions to port clearance.</p>
+  </div>
+
+  <div class="services-grid reveal">
+    <div class="service-card">
+      <div class="service-num">01</div>
+      <div class="service-icon-row">
+        <div class="service-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+        </div>
+        <h3>Custom Packaging &amp; Private Labeling</h3>
+      </div>
+      <p>Your brand, our infrastructure. We produce and source products in your specified packaging format — whether retail-ready, foodservice bulk, or private-label SKU — with full compliance to your market requirements.</p>
+      <ul class="service-points">
+        <li>Custom box sizes, bag weights, and label designs</li>
+        <li>Multilingual labeling for EU, GCC, and Asian markets</li>
+        <li>Brand identity integration from concept to container</li>
+        <li>MOQs aligned to buyer volume requirements</li>
+      </ul>
+    </div>
+
+    <div class="service-card">
+      <div class="service-num">02</div>
+      <div class="service-icon-row">
+        <div class="service-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+        </div>
+        <h3>Export Documentation &amp; Compliance</h3>
+      </div>
+      <p>We handle the paperwork so your shipments clear customs without delay. Our team prepares complete documentation packages aligned with the destination country's import requirements and international trade standards.</p>
+      <ul class="service-points">
+        <li>Certificates of Origin (Arab League, EUR.1, Form A)</li>
+        <li>Phytosanitary and health certificates</li>
+        <li>Packing lists, commercial invoices, and BOL</li>
+        <li>Compliance with EU, GCC, and ASEAN import rules</li>
+      </ul>
+    </div>
+
+    <div class="service-card">
+      <div class="service-num">03</div>
+      <div class="service-icon-row">
+        <div class="service-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+        </div>
+        <h3>Logistics &amp; Shipping Coordination</h3>
+      </div>
+      <p>We coordinate the full journey from factory floor or farm gate to the buyer's destination port. By working with established freight forwarders and shipping lines operating from Egyptian ports, we keep transit timelines and costs predictable.</p>
+      <ul class="service-points">
+        <li>FCL and LCL container booking at Alexandria &amp; Port Said</li>
+        <li>Reefer containers for fresh and chilled cargo</li>
+        <li>Pre-shipment inspection coordination</li>
+        <li>Real-time shipping status updates for buyers</li>
+      </ul>
+    </div>
+
+    <div class="service-card">
+      <div class="service-num">04</div>
+      <div class="service-icon-row">
+        <div class="service-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
+        </div>
+        <h3>Scalable Supply Chain</h3>
+      </div>
+      <p>Whether you need a trial container or 50-container annual program, our supplier network scales with your growth. We maintain active relationships across multiple sourcing regions within Egypt to ensure supply continuity regardless of seasonal conditions.</p>
+      <ul class="service-points">
+        <li>Multi-supplier redundancy for critical product lines</li>
+        <li>Seasonal sourcing calendar shared in advance</li>
+        <li>Annual supply agreements with fixed price windows</li>
+        <li>Dedicated account manager for volume buyers</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why" style="background:var(--navy-mid); max-width:100%; padding-left:5%; padding-right:5%;">
+  <div style="max-width:1200px; margin:0 auto;">
+    <div class="why-layout">
+      <div class="why-left reveal">
+        <p class="section-eyebrow">Why Partner With Us</p>
+        <p class="big-quote">International buyers don't just need a supplier. They need a partner who can <em>guarantee</em> what they promised.</p>
+        <p style="font-size:0.92rem; color:var(--muted); line-height:1.75; margin-bottom:2.5rem;">We built our business around the things that matter most to importers: predictability, documentation, communication, and quality that doesn't waver between shipments.</p>
+
+        <div class="process-steps">
+          <div class="process-step">
+            <div class="step-line-wrap">
+              <div class="step-dot">1</div>
+              <div class="step-connector"></div>
+            </div>
+            <div class="step-body">
+              <h5>Inquiry &amp; RFQ</h5>
+              <p>Submit your product requirements. We respond within 24 hours with availability, pricing indication, and lead times.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-line-wrap">
+              <div class="step-dot">2</div>
+              <div class="step-connector"></div>
+            </div>
+            <div class="step-body">
+              <h5>Sample &amp; Specification Confirmation</h5>
+              <p>We provide physical samples and a full product data sheet for buyer approval before production commitment.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-line-wrap">
+              <div class="step-dot">3</div>
+              <div class="step-connector"></div>
+            </div>
+            <div class="step-body">
+              <h5>Production &amp; QC</h5>
+              <p>Products are sourced or manufactured under agreed specifications with quality checks at every critical stage.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-line-wrap">
+              <div class="step-dot">4</div>
+              <div class="step-connector"></div>
+            </div>
+            <div class="step-body">
+              <h5>Documentation &amp; Shipment</h5>
+              <p>Full documentation package prepared in parallel. Cargo loaded, sealed, and shipped from an Egyptian port.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="step-line-wrap">
+              <div class="step-dot">5</div>
+              <div class="step-connector"></div>
+            </div>
+            <div class="step-body">
+              <h5>Delivery &amp; Follow-Up</h5>
+              <p>We track shipment status and provide the buyer with complete post-shipment documentation for customs clearance.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="why-right reveal">
+        <div class="why-cards">
+          <div class="why-card">
+            <div class="why-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <h4>Export-Ready Operations</h4>
+              <p>Every order leaves Egypt with complete documentation, compliant packaging, and pre-shipment inspection results — so your customs process is smooth.</p>
+            </div>
+          </div>
+          <div class="why-card">
+            <div class="why-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+            </div>
+            <div>
+              <h4>Consistent Quality Control</h4>
+              <p>Our QC process applies at supplier level, during packing, and at point of loading — giving you three independent checks before cargo departs.</p>
+            </div>
+          </div>
+          <div class="why-card">
+            <div class="why-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <h4>Reliable Sourcing Network</h4>
+              <p>We maintain relationships with multiple approved suppliers per category, ensuring supply continuity even during high-demand periods.</p>
+            </div>
+          </div>
+          <div class="why-card">
+            <div class="why-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <div>
+              <h4>Flexible Order Volumes</h4>
+              <p>We accommodate trial shipments for new buyers and high-volume annual programs for established import partners — with no one-size-fits-all minimum.</p>
+            </div>
+          </div>
+          <div class="why-card">
+            <div class="why-card-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <div>
+              <h4>Fast, Professional Communication</h4>
+              <p>We respond to inquiries within 24 hours, provide documentation proactively, and keep buyers informed at every stage of the export process.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" style="padding-top:6rem; padding-bottom:6rem;">
+  <div class="inner">
+    <div class="section-header reveal">
+      <p class="section-eyebrow">Standards &amp; Compliance</p>
+      <h2 class="section-title">Built to Meet Your <em>Import Requirements</em></h2>
+      <p class="section-desc">We operate within internationally recognized quality and compliance frameworks — ensuring our products meet the standards required by importers across the EU, GCC, Asia-Pacific, and North America.</p>
+    </div>
+
+    <div class="cert-grid reveal">
+      <div class="cert-card">
+        <div class="cert-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h4>Food Safety Management</h4>
+        <p>Our food suppliers operate under HACCP principles and food safety management systems aligned with international requirements for processing facilities.</p>
+        <span class="cert-placeholder">HACCP · ISO 22000</span>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>
+        </div>
+        <h4>Quality Assurance Systems</h4>
+        <p>Quality management procedures aligned with ISO 9001 standards, covering supplier evaluation, in-process checks, and final shipment verification protocols.</p>
+        <span class="cert-placeholder">ISO 9001 · TUV</span>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+        </div>
+        <h4>Phytosanitary Compliance</h4>
+        <p>Fresh produce exports are supported by Egyptian Ministry of Agriculture phytosanitary certificates, meeting EU and GCC import requirements for plant health.</p>
+        <span class="cert-placeholder">EPPO · IPPC Standards</span>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        </div>
+        <h4>Export Documentation</h4>
+        <p>We prepare full documentation packages: Certificate of Origin (Arab League, EUR.1), commercial invoice, packing list, bill of lading, and COA where required.</p>
+        <span class="cert-placeholder">Full Doc Package</span>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        </div>
+        <h4>International Trade Standards</h4>
+        <p>Products comply with destination market standards including EU Regulation (EC) 396/2005 for MRL, GCC conformity requirements, and standard Incoterms shipping terms.</p>
+        <span class="cert-placeholder">EU · GCC · ASEAN</span>
+      </div>
+      <div class="cert-card">
+        <div class="cert-icon-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+        </div>
+        <h4>Halal &amp; Religious Compliance</h4>
+        <p>For buyers in Muslim-majority markets, our food products can be sourced from Halal-certified suppliers with supporting documentation for import clearance.</p>
+        <span class="cert-placeholder">Halal Certified Suppliers</span>
+      </div>
+    </div>
+
+    <!-- QA PROCESS -->
+    <div style="margin-top:5rem;" class="reveal">
+      <div class="section-header" style="margin-bottom:0;">
+        <p class="section-eyebrow">Quality Assurance</p>
+        <h2 class="section-title">How We Ensure <em>Every Shipment</em> Meets Standard</h2>
+      </div>
+    </div>
+    <div class="qa-timeline reveal">
+      <div class="qa-step">
+        <div class="qa-num">1</div>
+        <div>
+          <h5>Supplier Audit</h5>
+          <p>Facility inspection and supplier qualification before first order</p>
+        </div>
+      </div>
+      <div class="qa-step">
+        <div class="qa-num">2</div>
+        <div>
+          <h5>Specification Lock</h5>
+          <p>Agreed spec sheet signed off by buyer before production begins</p>
+        </div>
+      </div>
+      <div class="qa-step">
+        <div class="qa-num">3</div>
+        <div>
+          <h5>In-Process QC</h5>
+          <p>Quality checks during grading, processing, and packing stages</p>
+        </div>
+      </div>
+      <div class="qa-step">
+        <div class="qa-num">4</div>
+        <div>
+          <h5>Pre-Shipment Inspection</h5>
+          <p>Independent or in-house inspection before container loading</p>
+        </div>
+      </div>
+      <div class="qa-step">
+        <div class="qa-num">5</div>
+        <div>
+          <h5>Documentation Release</h5>
+          <p>Full doc package released upon successful QC and loading confirmation</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT / RFQ -->
+<section id="contact" style="padding-top:6rem; padding-bottom:6rem;">
+  <div class="inner">
+    <div class="contact-info reveal">
+      <p class="section-eyebrow">Get in Touch</p>
+      <h2 class="section-title">Ready to Source from <em>Egypt</em>?</h2>
+      <p class="section-desc">Submit a Request for Quotation or reach out directly. We respond to all qualified inquiries within 24 business hours with pricing indication and product availability.</p>
+
+      <div class="contact-detail">
+        <div class="c-row">
+          <div class="c-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div class="c-text">
+            <small>Email</small>
+            <span><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="b4d5d9c6d2c6dbd9d1d3cdc4c0f4d3d9d5ddd89ad7dbd9">[email&#160;protected]</a></span>
+          </div>
+        </div>
+        <div class="c-row">
+          <div class="c-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div class="c-text">
+            <small>Location</small>
+            <span>Cairo, Egypt – International Export Division</span>
+          </div>
+        </div>
+        <div class="c-row">
+          <div class="c-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 3v5h-7V8z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          </div>
+          <div class="c-text">
+            <small>Operations</small>
+            <span>Shipping · Logistics · International Trade</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="https://wa.me/20XXXXXXXXXX" class="whatsapp-btn" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12.005 2C6.494 2 2.006 6.487 2.006 12c0 1.823.5 3.544 1.378 5.02L2 22l5.085-1.374A9.965 9.965 0 0 0 12.005 22C17.516 22 22 17.514 22 12c0-5.514-4.484-10-9.995-10zm0 18.163a8.155 8.155 0 0 1-4.162-1.138l-.297-.178-3.057.826.826-3.037-.197-.316A8.154 8.154 0 0 1 3.837 12c0-4.509 3.66-8.168 8.168-8.168 4.508 0 8.163 3.659 8.163 8.168 0 4.508-3.655 8.163-8.163 8.163z"/></svg>
+        WhatsApp Inquiry
+      </a>
+    </div>
+
+    <div class="rfq-form reveal">
+      <h3>Request a Quotation</h3>
+      <p class="form-sub">Fill in your requirements and our export team will prepare a tailored proposal.</p>
+
+      <div class="form-grid">
+        <div class="form-group">
+          <label>Full Name *</label>
+          <input type="text" placeholder="Your name">
+        </div>
+        <div class="form-group">
+          <label>Company Name *</label>
+          <input type="text" placeholder="Your company">
+        </div>
+        <div class="form-group">
+          <label>Country *</label>
+          <input type="text" placeholder="Your country">
+        </div>
+        <div class="form-group">
+          <label>Email Address *</label>
+          <input type="email" placeholder="your@email.com">
+        </div>
+        <div class="form-group">
+          <label>Product Interest</label>
+          <select>
+            <option value="" disabled selected>Select a category</option>
+            <option>Fruits</option>
+            <option>Vegetables</option>
+            <option>Spices</option>
+            <option>Foodstuffs</option>
+            <option>Textiles &amp; Clothing</option>
+            <option>Plastics</option>
+            <option>Electrical Parts</option>
+            <option>Miscellaneous</option>
+            <option>Multiple Categories</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Estimated Quantity</label>
+          <input type="text" placeholder="e.g. 1 FCL container / 20 MT">
+        </div>
+        <div class="form-group full">
+          <label>Message / Specifications</label>
+          <textarea placeholder="Describe your product requirements, packaging preferences, target market, or any other relevant details..."></textarea>
+        </div>
+      </div>
+      <button class="form-submit" onclick="handleSubmit()">
+        Submit Request for Quotation →
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="nav-logo">
+        <span style="font-size:1.4rem;">Amr From Egypt</span>
+        <span>Egyptian Exporters to the World</span>
+      </div>
+      <p>A premier Egyptian export partner supplying international wholesale buyers with fruits, vegetables, spices, foodstuffs, textiles, plastics, and electrical components — with full documentation and logistics coordination.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Products</h5>
+      <ul>
+        <li><a href="#products" onclick="showCat('fruits')">Fruits</a></li>
+        <li><a href="#products" onclick="showCat('vegetables')">Vegetables</a></li>
+        <li><a href="#products" onclick="showCat('spices')">Spices</a></li>
+        <li><a href="#products" onclick="showCat('foodstuffs')">Foodstuffs</a></li>
+        <li><a href="#products" onclick="showCat('textiles')">Textiles</a></li>
+        <li><a href="#products" onclick="showCat('plastics')">Plastics</a></li>
+        <li><a href="#products" onclick="showCat('electrical')">Electrical Parts</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Company</h5>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#services">Export Services</a></li>
+        <li><a href="#why">Why Choose Us</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Request a Quote</a></li>
+        <li><a href="/cdn-cgi/l/email-protection#b8d9d5cadecad7d5dddfc1c8ccf8dfd5d9d1d496dbd7d5"><span class="__cf_email__" data-cfemail="e7868a958195888a82809e9793a7808a868e8bc984888a">[email&#160;protected]</span></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Amr From Egypt. Cairo, Egypt – International Export Division.</p>
+    <p style="color:var(--gold); font-size:0.72rem; letter-spacing:0.1em; text-transform:uppercase;">Connecting Markets Globally · Shipping · Logistics · International Trade</p>
+  </div>
+</footer>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js" defer></script><script>
+  // Mobile menu
+  const hamBtn = document.getElementById('hamBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+  hamBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('open');
+  });
+  function closeMenu() {
+    mobileMenu.classList.remove('open');
+  }
+
+  // Product tabs
+  function showCat(id) {
+    document.querySelectorAll('.category-panel').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    const panel = document.getElementById('cat-' + id);
+    if (panel) panel.classList.add('active');
+    const tabs = document.querySelectorAll('.tab-btn');
+    const catMap = ['fruits','vegetables','spices','foodstuffs','textiles','plastics','electrical','misc'];
+    const idx = catMap.indexOf(id);
+    if (idx >= 0 && tabs[idx]) tabs[idx].classList.add('active');
+  }
+
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  reveals.forEach(el => observer.observe(el));
+
+  // Form submit
+  function handleSubmit() {
+    const btn = document.querySelector('.form-submit');
+    btn.textContent = '✓ Inquiry Sent — We\'ll Respond Within 24 Hours';
+    btn.style.background
